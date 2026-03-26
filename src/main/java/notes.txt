@@ -1,0 +1,18 @@
+A Program to show use of @ConfigurationProperties annotation:
+Programs:
+* SpringBootCoreApplication3Application.java
+* Address.java
+* Computer.java
+* Course.java
+* Employee.java
+* Student.java
+* TestRunner.java
+* AppConfig.java
+Notes:
+
+Output:
+Employee [empId=101, empName=John, age=29, designation=Software Engineering, salary=45000.0]
+Student [sId=201, sName=Mike, age=21, courses=[Course [courseId=C101, courseName=Java, courseFee=1200.0, courseDuration=90Days], Course [courseId=C102, courseName=Python, courseFee=null, courseDuration=60Days]]]
+Address [houseNo=202-2/1, street=High-tech city, city=Hyderabad, zone=null, state=Telangana, country=India, zipcode=506990]
+Computer [model=litebook, brand=HP, ram=16GB, processor=Intel-I7, price=75000.0]
+From SpringBootCoreApplication3Application class run method
